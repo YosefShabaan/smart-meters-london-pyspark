@@ -1,0 +1,22 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Spark & Big Data local artifacts
+*.parquet
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Raw datasets (downloaded via kagglehub at runtime)
+data/
+*.csv
+*.zip
+kaggle.json
+
+# OS
+.DS_Store
+Thumbs.db
